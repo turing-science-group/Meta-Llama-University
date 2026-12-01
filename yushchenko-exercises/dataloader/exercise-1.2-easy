@@ -1,0 +1,12 @@
+Add a "dataloader.py" script in this repository which will do the following. 
+Here is the official PyTorch tutorial: https://docs.pytorch.org/tutorials/beginner/basics/data_tutorial.html
+(1) Translate the "question-answer" templates below to your favourite foreign language (i.e. any language *except* English). 
+(3) Create a DataLoader class with PyTorch which can generate >10,000 question-answer pairs like this.  
+    - create the question/answer pairs using these two pieces of data
+    - wrap them in a DataLoader class, and output the train_dataloader & test_dataloader
+
+-
+Q: John has three apples and four bananas. Samantha has five oranges and three bananas. Tim gives John three oranges, and gives Samantha two oranges. 
+How many fruits do John and Samantha have in total? 
+A: 20 
+-

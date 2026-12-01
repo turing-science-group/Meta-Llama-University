@@ -1,4 +1,4 @@
-Design a type 0 Chomsky formal grammar that can valid >10,000 Pythonic inputs/outputs, such as the one below. Note that a type 0 Chomsky formal grammar is equivalent to a Turing machines.
+Write up a Python class implementing a Turing machine that can valid >10,000 Pythonic inputs/outputs, such as the one below. Note that a Turing machine is equivalent to a type 0 Chomsky grammar; you may use multi-tape versions if needed (https://en.wikipedia.org/wiki/Multitape_Turing_machine). 
 
 #1. 
 <INPUT>: x = 3; x = x+5; print(x); y=3; print(x - y);  

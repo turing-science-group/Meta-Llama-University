@@ -1,4 +1,4 @@
-Write up a proof constructing a Turing machine that can generate >10,000 Pythonic inputs/outputs, such as the one below. 
+Write up a proof constructing a Turing machine that can generate >10,000 Pythonic inputs/outputs, such as the one below (FOR/WHILE/IF loops are *NOT* needed for this exercise). 
 
 Note that a Turing machine is equivalent to a type 0 Chomsky grammar. 
 You may use multi-tape versions if needed (https://en.wikipedia.org/wiki/Multitape_Turing_machine). 

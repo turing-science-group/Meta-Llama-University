@@ -1,10 +1,11 @@
 Consider the Coxeter group G = G(m) with three generators <a_1, a_2, a_3> and the relations given below; here m = (m_{11}, m_{12}, m_{23}) is a 3-tuple of integers. 
 
 a_1^2 = a_2^2 = a_3^2 
-(a_1*a_2)^{m_{12}) = 1
-(a_1*a_3)^{m_{13}) = 1
-(a_2*a_3)^{m_{23}) = 1
+if m_12 < \infty: (a_1*a_2)^{m_{12}) = 1
+if m_13 < \infty: (a_1*a_3)^{m_{13}) = 1
+if m_23 < \infty: (a_2*a_3)^{m_{23}) = 1 
 
-Let H(G) be the associated Hecke algebra. Explicitly write down a basis of the Hecke algebra (it will usually be infinite-dimensional, with a finite number of exceptions). 
-
-
+Let H(G) be the associated Hecke algebra. Fix m_{12} = 4, m_{23} = 6, m_{23} = \infty. 
+Explicitly write down a basis of the Hecke algebra
+Use a recursive approach to compute the Kazhdan-Lusztig basis elements for 5 randomly chosen words with length less than 5.
+Please use a simple Python program if needed (eg. for the randomly generated words). 
